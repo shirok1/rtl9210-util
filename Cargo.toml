@@ -10,22 +10,22 @@ keywords = ["nvme", "smart", "rtl9210", "usb", "macos"]
 categories = ["command-line-utilities", "hardware-support"]
 
 [dependencies]
-anyhow = "1"
-clap = { version = "4", features = ["derive"] }
-plist = "1"
-serde = { version = "1", features = ["derive"] }
-objc2 = "0.6"
-objc2-io-usb-host = "0.3"
-objc2-foundation = { version = "0.3", default-features = false, features = ["NSData", "NSError", "NSString"] }
-objc2-io-kit = { version = "0.3", default-features = false, features = ["libc"] }
-objc2-core-foundation = { version = "0.3", default-features = false, features = ["CFDictionary", "CFNumber", "CFString"] }
-tempfile = "3"
-sha2 = "0.10"
-libc = "0.2"
-signal-hook = "0.3"
-mach2 = "0.5"
-serde_json = "1"
-shlex = "1"
-objc2-disk-arbitration = "0.3"
-dispatch2 = "0.3"
-serde_bytes = "0.11"
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+dispatch2 = { version = "0.3.1", default-features = false, features = ["std", "objc2"] }
+libc = "0.2.191"
+mach2 = "0.5.0"
+objc2 = "0.6.5"
+objc2-core-foundation = { version = "0.3.2", default-features = false, features = ["CFDictionary", "CFNumber", "CFString"] }
+objc2-disk-arbitration = { version = "0.3.2", default-features = false, features = ["std", "DADisk", "DADissenter", "DASession", "dispatch2", "libc", "objc2"] }
+objc2-foundation = { version = "0.3.2", default-features = false, features = ["NSData", "NSError", "NSString"] }
+objc2-io-kit = { version = "0.3.2", default-features = false, features = ["libc"] }
+objc2-io-usb-host = { version = "0.3.2", default-features = false, features = ["std", "IOUSBHostDefinitions", "IOUSBHostDevice", "IOUSBHostIOSource", "IOUSBHostInterface", "IOUSBHostObject", "IOUSBHostPipe", "block2", "dispatch2", "objc2-io-kit"] }
+plist = "1.10.5"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_bytes = "0.11.19"
+serde_json = "1.0.154"
+sha2 = "0.10.9"
+shlex = "1.3.0"
+signal-hook = { version = "0.3.18", default-features = false }
+tempfile = "3.27.0"
