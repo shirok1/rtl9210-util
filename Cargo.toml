@@ -1,0 +1,31 @@
+[package]
+name = "rtl9210-util"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+description = "Read NVMe health and SMART logs from Realtek RTL9210 USB enclosures on macOS"
+license = "MIT"
+readme = "README.md"
+keywords = ["nvme", "smart", "rtl9210", "usb", "macos"]
+categories = ["command-line-utilities", "hardware-support"]
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+plist = "1"
+serde = { version = "1", features = ["derive"] }
+objc2 = "0.6"
+objc2-io-usb-host = "0.3"
+objc2-foundation = { version = "0.3", default-features = false, features = ["NSData", "NSError", "NSString"] }
+objc2-io-kit = { version = "0.3", default-features = false, features = ["libc"] }
+objc2-core-foundation = { version = "0.3", default-features = false, features = ["CFDictionary", "CFNumber", "CFString"] }
+tempfile = "3"
+sha2 = "0.10"
+libc = "0.2"
+signal-hook = "0.3"
+mach2 = "0.5"
+serde_json = "1"
+shlex = "1"
+objc2-disk-arbitration = "0.3"
+dispatch2 = "0.3"
+serde_bytes = "0.11"
