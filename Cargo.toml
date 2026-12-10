@@ -5,6 +5,7 @@ edition = "2024"
 rust-version = "1.89"
 description = "Read NVMe health and SMART logs from Realtek RTL9210 USB enclosures on macOS"
 license = "MIT"
+repository = "https://github.com/shirok1/rtl9210-util"
 readme = "README.md"
 keywords = ["nvme", "smart", "rtl9210", "usb", "macos"]
 categories = ["command-line-utilities", "hardware-support"]
